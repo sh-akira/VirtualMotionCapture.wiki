@@ -80,8 +80,8 @@ LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、r
 SteamライブラリからAudicaのプロパティ開いて[一般]起動オプションに“-vrmode openvr”と入力  
 <a href="https://togetter.com/li/1344202">【Oculus Rift+バーチャルモーションキャプチャー+LIVでMR合成する方法】</a>
 
-## VRゲーム・アプリ固有のよくある質問
-### H3VRとLIV合成をする際に位置が合わない
+# VRゲーム・アプリ固有のよくある質問
+## H3VRとLIV合成をする際に位置が合わない
 H3VR側のバグでゲーム内に3本目のコントローラーが出現するバグがあり現在合成位置が合いません。**ゲーム側の修正を待ってください。**
   
 ## Racket FuryとLIV合成をする際に位置が合わない
