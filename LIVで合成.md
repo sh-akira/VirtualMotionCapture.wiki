@@ -49,6 +49,14 @@ LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、r
 * LIV立ち上げ直後のVirtual Camera DriverのInstallをしてください
 * SteamVRがセーフモードの場合ドライバが読み込まれない為エラーになります。セーフモードは必ず解除してください。
 
+## LIVの仮想コントローラーがInstallしてもSteamVRに表示されず選択できない
+* コントローラーが2本とも電源入っているか確認してください
+* LIVのLaunch Compositorをしているか確認してください
+* LIVを標準のCドライブから別の場所に移動すると仮想コントローラーを認識しなくなります。  
+　その場合はC:\Users\ユーザー名\AppData\Local\openvrフォルダにある  
+　openvrpaths.vrpathファイルをold_openvrpaths.vrpath等に名前を変更して、SteamVRとLIVを再起動後に  
+　再度Installボタンからやり直してください。  
+
 ## LIVでBeatSaberを実行するとカメラが点滅する/LIVにBeatSaberが表示されない
 * CameraPlus MOD をインストールしているとLIVのカメラと競合します。MODを削除してください。
 
