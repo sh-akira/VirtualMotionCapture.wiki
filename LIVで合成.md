@@ -57,6 +57,11 @@ LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、r
 　openvrpaths.vrpathファイルをold_openvrpaths.vrpath等に名前を変更して、SteamVRとLIVを再起動後に  
 　再度Installボタンからやり直してください。  
 
+## Conflictと表示されてLIVの仮想コントローラーがインストールできない
+* LIVのインストール先を変更した場合に発生します。(SteamでLIVをアンインストールしてから別の場所にインストールしても発生します)
+* 回避するにはLIV上でSteamVR DriverのUninstallを行ってからSteamでLIVをアンインストールして新しい場所にインストールしてください。
+* すでにConflictになってしまった場合はConflictボタンを押すとドライバを上書きするか尋ねられるのでOKを選ぶと修正されます。
+
 ## LIVでBeatSaberを実行するとカメラが点滅する/LIVにBeatSaberが表示されない
 * CameraPlus MOD をインストールしているとLIVのカメラと競合します。MODを削除してください。
 
