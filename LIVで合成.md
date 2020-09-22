@@ -7,13 +7,14 @@
     * １． LIVのexternalcamera.cfgファイルをインポートで、「空のファイル」をロードする。これによりLIVの仮想トラッカーの位置がゼロになる
     * ２． バーチャルモーションキャプチャーから、「LIV Virtual Camera」を選択し「externalcamera.cfgの書き出し」を行う
     * ３． 書き出したexternalcamera.cfgファイルをLIVにロードさせる。位置が一致したカメラアングルになる
+    * 本内容を動画解説しているものは　[こちら](https://youtu.be/nC22UvFlzL8)
 * 原因
     * LIV v2.0.0 では、externalcamera.cfgファイルを0地点からのオフセットとして再計算するようになったため
     * バーチャルモーションキャプチャーはあくまでもLIV Virtual Cameraを基準にしてオフセット位置をexternalcamera.cfgファイルに出力します
          * externalcamera.cfgファイルの本来の仕様の通りです
 
 ## LIVのexternalcamera.cfgファイルをインポート/エクスポートする項目が見当たらなくなった
-* バージョンv1.0.0へのアップデートによってデフォルトでは表示されなくなりました
+* バージョンv1.0.0以降、デフォルトでは項目が表示されなくなりました
 * 下記の通り、Detailsにチェックを入れてください
 <blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">
 <a href="https://www.youtube.com/watch?v=M_-OUxb15q0">https://www.youtube.com/watch?v=M_-OUxb15q0</a><br>
@@ -21,7 +22,7 @@
 </p>&mdash; 猫井夕菜（ゆうな） (<a href="https://www.twitter.com/nekoi7yu">@nekoi7yu</a>)  <a href="https://creativecommons.org/licenses/by/3.0/deed.ja">CC BY</a> </blockquote>
 
 ## "MIXED REALITY POWERED BY LIV"のメッセージを消したい
-LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、remove-watermarkチャンネルのアンケートに答えると貰えるキーをSteam内のゲーム-Steamでアイテムを有効化すると消せます。
+* 求む、最新情報
 
 ## 動作が重い
 * LIV自体の推奨動作環境自体が最新のi7とGTX1080です。そのうえでバーチャルモーションキャプチャーや録画を動かすので相応のスペックが必要です。  
@@ -37,8 +38,7 @@ LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、r
 * ゲームは別で起動せずに、LIV上からLaunchを押して実行してください
 * 上記で改善しない場合、externalcamera.cfgをゲームフォルダに置いてゲームを別で起動してから、LIV上でマニュアルで合成することもできます。詳細は下記のTogetterまとめを参照してください。<br>
 <a href="https://togetter.com/li/1344214">【バーチャルモーションキャプチャー+LIVでMR合成する方法（マニュアル編）】</a>
-* AMD Radeonグラフィックボードでは動きません
-* Oculus版ゲームは動きませんSteamでOpenVRで動作する場合のみ
+* Oculus版ゲームは動きません。アプリによっては、Steam版やOpenVRモードに切り替えることができるものがあります。
 * 内蔵GPUとグラフィックボード両方にモニタが接続されてる場合、LIVに限らずゲームにおいては様々なトラブルが発生します。モニタはグラフィックボードのみに接続してください。
 * ノートPCのみに発生する不具合が確認されています。タスクマネージャーを開いて「プロセス」タブの右端の「GPUエンジン」を確認してください。この項目でLIVとVRゲームが別の数字を表示している場合、正常に動きません。その場合、以下の手順を試してください<br>
 まず、以下のページを読み「高パフォーマンス NVIDIA プロセッサ」をグローバル設定で選択する所まで進めてください。<br>
@@ -50,28 +50,10 @@ LIVを立ち上げた直後のJoin DiscordでLIV公式のDiscordに参加し、r
 * バーチャルモーションキャプチャーの詳細設定内の仮想Webカメラを有効にするチェックを入れてください
 * LIV側に解像度が違うエラーが表示されている場合、バーチャルモーションキャプチャーの詳細設定から正しい解像度を選択してください
 * VMC_Cameraの解像度選択で、ARGBの解像度を選択している場合、XRGBに変更してください。
-* AMD Radeonグラフィックカードでは動きません
 * 内蔵GPUがある場合LIVが内蔵GPUで起動してしまう場合があります。モニターをグラフィックボードに接続しているもののみにするか、Nvidiaコントロールパネルからグラフィックボードの使用を強制してください。現在どのGPUで実行されているかはタスクマネージャで見ることが出来ます。バーチャルモーションキャプチャーとLIVとゲーム全て同じグラフィックボードで動作している必要があります。
 
 ## LIVのカメラリストにVMC_Cameraが表示されない
 バーチャルモーションキャプチャーの詳細設定画面から仮想カメラのインストールを先に行ってください
-
-## LIVの仮想コントローラーがエラーで選択できない
-* LIV立ち上げ直後のVirtual Camera DriverのInstallをしてください
-* SteamVRがセーフモードの場合ドライバが読み込まれない為エラーになります。セーフモードは必ず解除してください。
-
-## LIVの仮想コントローラーがInstallしてもSteamVRに表示されず選択できない
-* コントローラーが2本とも電源入っているか確認してください
-* LIVのLaunch Compositorをしているか確認してください
-* LIVを標準のCドライブから別の場所に移動すると仮想コントローラーを認識しなくなります。  
-　その場合はC:\Users\ユーザー名\AppData\Local\openvrフォルダにある  
-　openvrpaths.vrpathファイルをold_openvrpaths.vrpath等に名前を変更して、SteamVRとLIVを再起動後に  
-　再度Installボタンからやり直してください。  
-
-## Conflictと表示されてLIVの仮想コントローラーがインストールできない
-* LIVのインストール先を変更した場合に発生します。(SteamでLIVをアンインストールしてから別の場所にインストールしても発生します)
-* 回避するにはLIV上でSteamVR DriverのUninstallを行ってからSteamでLIVをアンインストールして新しい場所にインストールしてください。
-* すでにConflictになってしまった場合はConflictボタンを押すとドライバを上書きするか尋ねられるのでOKを選ぶと修正されます。
 
 ## LIVでBeatSaberを実行するとカメラが点滅する/LIVにBeatSaberが表示されない
 * CameraPlus MOD をインストールしているとLIVのカメラと競合します。MODを削除してください。
@@ -105,11 +87,9 @@ SteamライブラリからAudicaのプロパティ開いて[一般]起動オプ�
 <a href="https://togetter.com/li/1344202">【Oculus Rift+バーチャルモーションキャプチャー+LIVでMR合成する方法】</a>
 
 # VRゲーム・アプリ固有のよくある質問
-## H3VRとLIV合成をする際に位置が合わない
-H3VR側のバグでゲーム内に3本目のコントローラーが出現するバグがあり現在合成位置が合いません。**ゲーム側の修正を待ってください。**
-  
-## Racket FuryとLIV合成をする際に位置が合わない
-* **Racket Fury側の最近の更新で合成が正しく出来なくなりました
+* H3VR
+  * H3VR側のバグでゲーム内に3本目のコントローラーが出現するバグがあり現在合成位置が合いません。**ゲーム側の修正を待ってください。**
+* Racket Fury
   * **ゲーム側の修正を待ってください**
-  * 過去のバージョンをインストールすると合成することは出来ます(ノーサポートです)。    
-* 通常モードに戻すにはゲームのフォルダに生成されているexternalcamera.cfgを削除してください  
+  * 過去バージョンを戻すと合成することは出来ます(ノーサポートです)。    
+  * 通常モードに戻すにはゲームのフォルダに生成されているexternalcamera.cfgを削除してください  
